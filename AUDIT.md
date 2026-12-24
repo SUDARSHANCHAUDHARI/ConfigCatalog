@@ -2,7 +2,7 @@
 
 Audit date: 2026-08-10
 
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 3 repositories; README.md now lists 6 (AgentsConfig, renovate-config and TmuxLauncher were added on 2026-10-19), so the figures below are out of date.
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 3 repositories; README.md now lists 7 (AgentsConfig, renovate-config and TmuxLauncher were added on 2026-10-19; stl-edge on 2026-12-24), so the figures below are out of date.
 
 ## Summary
 
