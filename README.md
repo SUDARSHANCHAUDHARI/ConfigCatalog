@@ -10,7 +10,7 @@ Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **C
 | [AILaunchers](https://github.com/SUDARSHANCHAUDHARI/AILaunchers) | No GitHub description is currently set. | Python | Private |
 | [ClaudeConfig](https://github.com/SUDARSHANCHAUDHARI/ClaudeConfig) | Claude Code global config — skills, hooks, rules | Python | Private |
 | [CodexConfig](https://github.com/SUDARSHANCHAUDHARI/CodexConfig) | Codex AI agent configuration — rules, skills, agents | Python | Private |
-| [renovate-config](https://github.com/SUDARSHANCHAUDHARI/renovate-config) | Shared Renovate config: 72h minimum release age, approval required for every update | Unknown | Private |
+| [RenovateConfig](https://github.com/SUDARSHANCHAUDHARI/RenovateConfig) | Shared Renovate config: 72h minimum release age, approval required for every update | Unknown | Private |
 | [stl-edge](https://github.com/SUDARSHANCHAUDHARI/stl-edge) | Cloudflare Workers for sudarshantechlabs.com category subdomains | Python | Private |
 | [TmuxLauncher](https://github.com/SUDARSHANCHAUDHARI/TmuxLauncher) | tmux launchers for Claude and Codex across personal and work zones (macOS .command apps + icon build) | Shell | Private |
 
