@@ -1,30 +1,38 @@
 # Configuration Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 3 repositories; README.md now lists 7 (AgentsConfig, RenovateConfig (then named renovate-config) and TmuxLauncher were added on 2026-10-19; stl-edge on 2026-12-24), so the figures below are out of date.
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 3
-- Private: 3
+- Repositories: 7
+- Private: 7
 - Public: 0
 - Archived: 0
-- Root README present: 2/3
-- Local repositories with uncommitted changes: 0/3
+- Root README present: 5/7
+- Local repositories with uncommitted changes: 3/7
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| Python | 3 |
+| Python | 4 |
+| JavaScript | 1 |
+| Shell | 1 |
+| Unknown | 1 |
+
+GitHub reports no primary language for `RenovateConfig`.
 
 ## Local worktrees requiring care
 
-No local repository in this category had uncommitted changes during the inventory.
+These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
+
+- AILaunchers (1 status entry)
+- CodexConfig (7 status entries)
+- TmuxLauncher (1 status entry)
 
 ## Missing root README files
 
+- AgentsConfig
 - ClaudeConfig
 
 ## Scope and limitations

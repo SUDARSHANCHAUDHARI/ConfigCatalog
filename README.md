@@ -8,7 +8,7 @@ Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **C
 |---|---|---|---|
 | [AgentsConfig](https://github.com/SUDARSHANCHAUDHARI/AgentsConfig) | Canonical shared agent infrastructure (hooks/skills/rules) symlinked into all four AI profiles | Python | Private |
 | [AILaunchers](https://github.com/SUDARSHANCHAUDHARI/AILaunchers) | No GitHub description is currently set. | Python | Private |
-| [ClaudeConfig](https://github.com/SUDARSHANCHAUDHARI/ClaudeConfig) | Claude Code global config — skills, hooks, rules | Python | Private |
+| [ClaudeConfig](https://github.com/SUDARSHANCHAUDHARI/ClaudeConfig) | Claude Code global config — skills, hooks, rules | JavaScript | Private |
 | [CodexConfig](https://github.com/SUDARSHANCHAUDHARI/CodexConfig) | Codex AI agent configuration — rules, skills, agents | Python | Private |
 | [RenovateConfig](https://github.com/SUDARSHANCHAUDHARI/RenovateConfig) | Shared Renovate config: 72h minimum release age, approval required for every update | Unknown | Private |
 | [stl-edge](https://github.com/SUDARSHANCHAUDHARI/stl-edge) | Cloudflare Workers for sudarshantechlabs.com category subdomains | Python | Private |
