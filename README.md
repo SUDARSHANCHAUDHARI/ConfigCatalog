@@ -1,6 +1,8 @@
 # Configuration Catalog
 
-Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Configuration** category.
+Catalog of the **7** repositories in the SudarshanTechLabs **Configuration** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
